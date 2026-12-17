@@ -4,7 +4,7 @@ Base e método da série mensal de fundos de ações brasileiros usada na **Cole
 
 - **Período:** fim de março de 2002 a outubro de 2026.
 - **Fonte:** Portal de Dados Abertos da CVM, baixada em 12/12/2026.
-- **Licença:** ODbL 1.0 (ver [LICENSE.md](LICENSE.md)).
+- **Licenças:** dados (`dados/`) sob ODbL 1.0, com crédito à CVM; código (`scripts/`) sob MIT. Ver [Licenças](#licenças).
 - **Regras:** escritas antes das contas (ver [REGRAS.md](REGRAS.md)).
 
 Isto é material educacional. Não é recomendação de investimento, e rendimento passado não garante rendimento futuro.
@@ -14,6 +14,13 @@ Isto é material educacional. Não é recomendação de investimento, e rendimen
 Contém informações das bases "[Fundos de Investimento: Documentos: Informe Diário](https://dados.cvm.gov.br/dataset/fi-doc-inf_diario)" e "[Fundos de Investimento: Informação Cadastral](https://dados.cvm.gov.br/dataset/fi-cad)", da Comissão de Valores Mobiliários, acessadas pelo [Portal de Dados Abertos da CVM](https://dados.cvm.gov.br/) e disponibilizadas sob a [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/). Os cálculos são do PulseCoins, não da CVM.
 
 A comparação usa o CDI do Banco Central (SGS, série 12). Os valores dele não estão aqui: o script `baixar_cdi.py` os busca na fonte.
+
+## Licenças
+
+- **Dados (`dados/`):** [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Quem usar deve dar o crédito à CVM, como acima, e manter sob a mesma licença a base derivada que usar em público.
+- **Código (`scripts/`):** [MIT](scripts/LICENSE). Ela não se estende aos dados.
+
+Detalhes em [LICENSE.md](LICENSE.md).
 
 ## Método, em resumo
 
