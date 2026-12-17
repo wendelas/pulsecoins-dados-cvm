@@ -1,0 +1,6 @@
+dados/cdi-diario.csv
+dados/cdi-mensal.csv
+__pycache__/
+*.zip
+cad/
+inf/
